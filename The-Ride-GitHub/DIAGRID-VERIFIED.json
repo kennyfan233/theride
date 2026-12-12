@@ -1,0 +1,72 @@
+{
+  "verified_at": "2026-12-11T22:30:17.497086+00:00",
+  "engine": "Diagrid Cloud / Dapr Workflow",
+  "project": "the-ride",
+  "app_id": "the-ride",
+  "run_id": "cloud-check-99c4b6c20bc1",
+  "before_crash": {
+    "id": "cloud-check-99c4b6c20bc1",
+    "stage": "director",
+    "done": [
+      "memory"
+    ],
+    "events": [],
+    "challenge": null,
+    "runtime_status": "WorkflowStatus.RUNNING"
+  },
+  "after_restart": {
+    "id": "cloud-check-99c4b6c20bc1",
+    "stage": "approval",
+    "done": [
+      "memory",
+      "director",
+      "review"
+    ],
+    "events": [],
+    "challenge": {
+      "title": "Leave a little room for the next chapter",
+      "narrative": "This station remembers how far you have come. Set off when you are ready.",
+      "objective": "Reach the next checkpoint and look for supply pickups on the way.",
+      "pace": "gentle",
+      "fuel_bonus": 18
+    },
+    "runtime_status": "WorkflowStatus.RUNNING"
+  },
+  "completed": {
+    "id": "cloud-check-99c4b6c20bc1",
+    "stage": "completed",
+    "done": [
+      "memory",
+      "director",
+      "review",
+      "approval",
+      "commit"
+    ],
+    "events": [],
+    "challenge": {
+      "title": "Leave a little room for the next chapter",
+      "narrative": "This station remembers how far you have come. Set off when you are ready.",
+      "objective": "Reach the next checkpoint and look for supply pickups on the way.",
+      "pace": "gentle",
+      "fuel_bonus": 18
+    },
+    "receipt": {
+      "id": "cloud-check-99c4b6c20bc1:accepted",
+      "challenge": {
+        "title": "Leave a little room for the next chapter",
+        "narrative": "This station remembers how far you have come. Set off when you are ready.",
+        "objective": "Reach the next checkpoint and look for supply pickups on the way.",
+        "pace": "gentle",
+        "fuel_bonus": 18
+      },
+      "snapshot": {
+        "chapter": 1,
+        "checkpoint": 70.0,
+        "fuel": 40.0,
+        "failures": 2
+      }
+    },
+    "runtime_status": "WorkflowStatus.COMPLETED"
+  },
+  "note": "Real cloud recovery with Neo4j; challenge generation was scripted, not a live model."
+}

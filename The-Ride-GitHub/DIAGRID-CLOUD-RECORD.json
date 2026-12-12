@@ -1,0 +1,145 @@
+{
+  "execution": {
+    "appId": "the-ride",
+    "conditions": {
+      "waitingExternalEvent": false
+    },
+    "createdAt": "2026-12-11T22:29:12.535273933Z",
+    "customStatus": "{\"stage\": \"completed\", \"done\": [\"memory\", \"director\", \"review\", \"approval\", \"commit\"], \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}, \"events\": [], \"receipt\": {\"id\": \"cloud-check-99c4b6c20bc1:accepted\", \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}, \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}}}",
+    "endAt": "2026-12-11T22:30:09.498547732Z",
+    "executionTimeMs": 56957,
+    "input": "{\"id\": \"cloud-check-99c4b6c20bc1\", \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}, \"fault\": \"slow\", \"owner\": \"c63cfb21dbf38ea56945e49c0e62afb889a495870eeda21f03bce110e2e9279b\"}",
+    "name": "journey_workflow",
+    "output": "{\"id\": \"cloud-check-99c4b6c20bc1:accepted\", \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}, \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}}",
+    "previousStatus": "",
+    "startAt": "2026-12-11T22:29:12.54177744Z",
+    "status": "completed",
+    "workflowId": "cloud-check-99c4b6c20bc1"
+  },
+  "history": [
+    {
+      "date": "2026-12-11T22:30:09.498547732Z",
+      "eventType": "ExecutionCompleted",
+      "metadata": {
+        "name": "journey_workflow",
+        "workflow_status": "completed"
+      }
+    },
+    {
+      "date": "2026-12-11T22:30:09.332328218Z",
+      "eventType": "TaskCompleted",
+      "metadata": {
+        "name": "commit_activity",
+        "task_execution_id": "0d79c2a9-b018-55a8-97a4-db823d5d6cee",
+        "task_scheduled_id": "5"
+      },
+      "output": "{\"id\": \"cloud-check-99c4b6c20bc1:accepted\", \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}, \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}}"
+    },
+    {
+      "date": "2026-12-11T22:30:07.461780487Z",
+      "eventId": "5",
+      "eventType": "TaskScheduled",
+      "metadata": {
+        "name": "commit_activity",
+        "task_execution_id": "0d79c2a9-b018-55a8-97a4-db823d5d6cee",
+        "task_scheduled_id": "5"
+      },
+      "input": "{\"id\": \"cloud-check-99c4b6c20bc1\", \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}, \"fault\": \"slow\", \"owner\": \"c63cfb21dbf38ea56945e49c0e62afb889a495870eeda21f03bce110e2e9279b\", \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}}"
+    },
+    {
+      "date": "2026-12-11T22:30:07.294041517Z",
+      "eventType": "EventRaised",
+      "metadata": {
+        "name": "player_decision"
+      },
+      "input": "{\"approved\": true}"
+    },
+    {
+      "date": "2026-12-11T22:29:57.970732131Z",
+      "eventId": "4",
+      "eventType": "TimerCreated",
+      "metadata": {
+        "external_event_name": "player_decision",
+        "fire_at": "9999-12-31 23:59:59.999999999 +0000 UTC",
+        "timer_id": "4",
+        "timer_type": "external_event"
+      }
+    },
+    {
+      "date": "2026-12-11T22:29:57.804690267Z",
+      "eventType": "TaskCompleted",
+      "metadata": {
+        "name": "review_activity",
+        "task_execution_id": "474d20ed-3463-5a38-b7d9-c08ecf7e5c87",
+        "task_scheduled_id": "3"
+      },
+      "output": "{\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}"
+    },
+    {
+      "date": "2026-12-11T22:29:56.430837066Z",
+      "eventId": "3",
+      "eventType": "TaskScheduled",
+      "metadata": {
+        "name": "review_activity",
+        "task_execution_id": "474d20ed-3463-5a38-b7d9-c08ecf7e5c87",
+        "task_scheduled_id": "3"
+      },
+      "input": "{\"id\": \"cloud-check-99c4b6c20bc1\", \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}, \"fault\": \"slow\", \"owner\": \"c63cfb21dbf38ea56945e49c0e62afb889a495870eeda21f03bce110e2e9279b\", \"challenge\": {\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}}"
+    },
+    {
+      "date": "2026-12-11T22:29:56.261946042Z",
+      "eventType": "TaskCompleted",
+      "metadata": {
+        "name": "director_activity",
+        "task_execution_id": "5a0fae14-455a-54c9-80ae-987cc071afa4",
+        "task_scheduled_id": "2"
+      },
+      "output": "{\"title\": \"Leave a little room for the next chapter\", \"narrative\": \"This station remembers how far you have come. Set off when you are ready.\", \"objective\": \"Reach the next checkpoint and look for supply pickups on the way.\", \"pace\": \"gentle\", \"fuel_bonus\": 18}"
+    },
+    {
+      "date": "2026-12-11T22:29:14.875171075Z",
+      "eventId": "2",
+      "eventType": "TaskScheduled",
+      "metadata": {
+        "name": "director_activity",
+        "task_execution_id": "5a0fae14-455a-54c9-80ae-987cc071afa4",
+        "task_scheduled_id": "2"
+      },
+      "input": "{\"id\": \"cloud-check-99c4b6c20bc1\", \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}, \"fault\": \"slow\", \"owner\": \"c63cfb21dbf38ea56945e49c0e62afb889a495870eeda21f03bce110e2e9279b\", \"memory\": {\"previous\": [], \"provider\": \"Neo4j\"}}"
+    },
+    {
+      "date": "2026-12-11T22:29:14.708222914Z",
+      "eventType": "TaskCompleted",
+      "metadata": {
+        "name": "memory_activity",
+        "task_execution_id": "5baead0b-b760-524c-bc4a-3fb1429aa1c0",
+        "task_scheduled_id": "1"
+      },
+      "output": "{\"previous\": [], \"provider\": \"Neo4j\"}"
+    },
+    {
+      "date": "2026-12-11T22:29:12.720962306Z",
+      "eventId": "1",
+      "eventType": "TaskScheduled",
+      "metadata": {
+        "name": "memory_activity",
+        "task_execution_id": "5baead0b-b760-524c-bc4a-3fb1429aa1c0",
+        "task_scheduled_id": "1"
+      },
+      "input": "{\"id\": \"cloud-check-99c4b6c20bc1\", \"snapshot\": {\"chapter\": 1, \"checkpoint\": 70.0, \"fuel\": 40.0, \"failures\": 2}, \"fault\": \"slow\", \"owner\": \"c63cfb21dbf38ea56945e49c0e62afb889a495870eeda21f03bce110e2e9279b\"}"
+    },
+    {
+      "date": "2026-12-11T22:29:12.535273933Z",
+      "eventType": "ExecutionStarted",
+      "metadata": {
+        "name": "journey_workflow",
+        "workflow_instance_id": "cloud-check-99c4b6c20bc1"
+      }
+    }
+  ],
+  "verification": {
+    "eventCount": 18,
+    "status": "unsigned"
+  }
+}
+

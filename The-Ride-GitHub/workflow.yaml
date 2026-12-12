@@ -1,0 +1,19 @@
+version: 1
+common:
+  appLogDestination: console
+  enableAppHealthCheck: false
+apps:
+  - appID: the-ride
+    appPort: 0
+    appDirPath: .
+    command:
+      - .venv/bin/uvicorn
+      - app.main:app
+      - --host
+      - 127.0.0.1
+      - --port
+      - '8000'
+    appProtocol: http
+    logLevel: info
+    appLogDestination: console
+    enableAppHealthCheck: false

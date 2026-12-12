@@ -1,0 +1,8 @@
+{
+  "service": "Neo4j Aura",
+  "verified_at": "2026-12-11T22:21:18.524141+00:00",
+  "run_id": "theride-integration-20261211T222111",
+  "receipt_count_after_two_commits": 1,
+  "memory_records_returned": 1,
+  "model": "scripted integration test, not AI inference"
+}
