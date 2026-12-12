@@ -1,6 +1,8 @@
 # Rollercoaster Rider — A Bipolar’s Life.
 Here! Click to play!
 https://kennyfan233.github.io/theride/
+Here is our demo!
+https://drive.google.com/file/d/1FyHG8-K0Cv_inVgALVZMydQ7_mOY97EV/view?usp=sharing
 
 **A bipolar experience game with a durable journey director.**
 
