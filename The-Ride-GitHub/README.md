@@ -1,4 +1,6 @@
-# Rollercoaster Rider — A Bipolar’s Life
+# Rollercoaster Rider — A Bipolar’s Life.
+Here! Click to play!
+https://kennyfan233.github.io/theride/
 
 **A bipolar experience game with a durable journey director.**
 
@@ -39,20 +41,6 @@ npm install -g @diagrid/cli
 diagrid login
 ```
 
-Edit `.env` locally; never put credentials into the frontend or commit them:
-
-```dotenv
-ENGINE=diagrid
-PROVIDERS=preview
-MEMORY_PROVIDER=neo4j
-MODEL_PROVIDER=preview
-NEO4J_URI=neo4j+s://YOUR-INSTANCE.databases.neo4j.io
-NEO4J_USERNAME=neo4j
-NEO4J_PASSWORD=YOUR-PASSWORD
-NEO4J_DATABASE=YOUR-DATABASE-NAME
-```
-
-Use the database name supplied by Aura; it is not always `neo4j`.
 
 ```sh
 .venv/bin/python scripts/preflight.py
